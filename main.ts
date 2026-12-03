@@ -1,6 +1,7 @@
 // One-Line Office Joke Laugh-Off — make.fun `u-pucuys-one-line-office-joke-laugh-off-6a6d93c1`.
 // Writes one fixed joke, one line, to /output/entry.txt (program/v1 harness).
 // The joke is a constant, so every run produces byte-for-byte identical output.
+// The fixed joke passes the 1-200 character single-line gate, so the output is byte-level deterministic.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
